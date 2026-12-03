@@ -1,3 +1,35 @@
+import json
+from pathlib import Path
+import joblib
+import pandas as pd
+import streamlit as st
+import plotly.express as px
+import sklearn
+
+st.set_page_config(page_title='SocialPulse', page_icon='📊', layout='wide')
+ROOT = Path(__file__).resolve().parent
+OUT = ROOT / 'socialpulse_outputs' if (ROOT / 'socialpulse_outputs' / 'Cleaned_Social_Media_Data.csv').exists() else ROOT
+px.defaults.template = 'plotly_white'
+px.defaults.color_discrete_sequence = ['#2563eb','#0d9488','#f59e0b','#8b5cf6','#64748b','#ec4899']
+st.markdown('''<style>
+.stApp {background: #f8fafc;}
+[data-testid=stSidebar] {background: #eef4ff;}
+[data-testid=stMetric] {background: white; border: 1px solid #dbe5f1; border-radius: 14px; padding: 18px;}
+[data-testid=stPlotlyChart] {background: white; border: 1px solid #e2e8f0; border-radius: 12px; padding: 8px;}
+h1,h2,h3 {letter-spacing: -0.025em;}
+</style>''', unsafe_allow_html=True)
+st.title('SocialPulse')
+st.caption('SOCIAL MEDIA IMPACT ANALYTICS  /  STUDENT LIFE & WELL-BEING')
+st.caption('Exploratory data analysis and educational machine learning demonstration')
+@st.cache_data
+def load_data():
+    return pd.read_csv(OUT / 'Cleaned_Social_Media_Data.csv')
+if not (OUT / 'Cleaned_Social_Media_Data.csv').exists():
+    st.error('Place the generated socialpulse_outputs folder next to app.py.')
+    st.stop()
+df = load_data()
+page = st.sidebar.radio('Navigate', ['Overview', 'Data Analysis', 'Impact Prediction', 'Model Performance', 'Key Insights'])
+if page == 'Overview':
     st.header('Understanding social media and student life')
     st.write('Explore patterns in social media habits, sleep, stress and academic performance, and compare classification models.')
     a,b,c,d = st.columns(4)
@@ -104,3 +136,4 @@ else:
     p=OUT/'Project_Findings.txt'
     if p.exists(): st.text(p.read_text())
     st.write('The dataset is imbalanced. Macro F1 gives each category equal weight. Outcome scores were excluded from prediction to reduce potential leakage. Dataset provenance and label construction remain unverified; external validation is needed.')
+
