@@ -3,7 +3,6 @@
 
 Explore the interactive SocialPulse dashboard, analyze social media usage, upload your own CSV dataset and predict social media impact.
 
-[Launch SocialPulse](https://social-media-impact-analysis.streamlit.app/)
 [![Streamlit App](https://img.shields.io/badge/Streamlit-Live_App-FF4B4B?logo=streamlit&logoColor=white)](https://social-media-impact-analysis.streamlit.app/)
 
 ## Project Overview
