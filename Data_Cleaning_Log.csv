@@ -1,0 +1,7 @@
+Problem,Action Taken,Reason
+Missing stress scores,Filled 46 missing values with median (13),Preserve records and reduce outlier influence
+Missing academic GPA,Filled 85 missing values with median (3.46),Avoid losing student records
+Duplicate records,Checked and removed duplicates if present,Prevent repeated observations
+Unnecessary text spaces,Removed leading and trailing spaces,Maintain consistent categorical values
+Duplicate student IDs,Checked student IDs for duplicates,Verify unique student identification
+Numerical value ranges,Examined minimum and maximum values,Identify potentially invalid values
