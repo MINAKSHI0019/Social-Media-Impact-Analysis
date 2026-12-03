@@ -8,7 +8,7 @@ import sklearn
 
 st.set_page_config(page_title='SocialPulse', page_icon='📊', layout='wide')
 ROOT = Path(__file__).resolve().parent
-OUT = ROOT / 'socialpulse_outputs'
+OUT = ROOT
 st.title('SocialPulse | Social Media Impact Analytics')
 st.caption('Exploratory data analysis and educational machine learning demonstration')
 @st.cache_data
