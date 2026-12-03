@@ -1,0 +1,12 @@
+Records: 4500
+Most common platform: Instagram
+Mean daily usage: 5.30 hours
+Impact distribution:
+Overall_Impact
+Beneficial    3681
+Neutral        654
+Negative       165
+Selected model (training CV): Logistic Regression
+Test accuracy: 0.8544
+Test macro F1: 0.7340
+Limitations: Label construction and dataset provenance are unverified. Outcome scores excluded from predictors to reduce potential leakage. Associations do not establish causation. Probabilities are not calibrated clinical risk estimates. Educational demonstration only. The same dataset was previously explored, so external validation is needed.

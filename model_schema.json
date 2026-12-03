@@ -1,0 +1,66 @@
+{
+  "model": "Logistic Regression",
+  "features": [
+    "Age",
+    "Gender",
+    "Academic_Level",
+    "Primary_Platform",
+    "Daily_Usage_Hours",
+    "Weekend_Extra_Hours",
+    "Device_Type",
+    "Late_Night_Usage",
+    "Social_Comparison_Frequency"
+  ],
+  "numerical": [
+    "Age",
+    "Daily_Usage_Hours",
+    "Weekend_Extra_Hours"
+  ],
+  "categorical": [
+    "Gender",
+    "Academic_Level",
+    "Primary_Platform",
+    "Device_Type",
+    "Late_Night_Usage",
+    "Social_Comparison_Frequency"
+  ],
+  "categories": {
+    "Gender": [
+      "Female",
+      "Male",
+      "Non-Binary",
+      "Prefer not to say"
+    ],
+    "Academic_Level": [
+      "High School",
+      "Postgraduate",
+      "Undergraduate"
+    ],
+    "Primary_Platform": [
+      "Instagram",
+      "LinkedIn",
+      "Reddit",
+      "Snapchat",
+      "TikTok",
+      "X (Twitter)",
+      "YouTube"
+    ],
+    "Device_Type": [
+      "Laptop/PC",
+      "Smartphone",
+      "Tablet"
+    ],
+    "Late_Night_Usage": [
+      "False",
+      "True"
+    ],
+    "Social_Comparison_Frequency": [
+      "Always",
+      "Frequently",
+      "Never",
+      "Rarely",
+      "Sometimes"
+    ]
+  },
+  "sklearn_version": "1.6.1"
+}

@@ -1,0 +1,6 @@
+Age,Gender,Academic_Level,Primary_Platform,Daily_Usage_Hours,Weekend_Extra_Hours,Device_Type,Late_Night_Usage,Social_Comparison_Frequency,Actual_Impact,Predicted_Impact,Probability_Beneficial,Probability_Negative,Probability_Neutral
+16,Male,High School,Instagram,5.0,2.5,Smartphone,False,Sometimes,Beneficial,Beneficial,0.856413672430668,0.00017387316142416053,0.1434124544079077
+17,Female,High School,Instagram,4.8,1.7,Laptop/PC,True,Sometimes,Beneficial,Beneficial,0.8025915392530084,0.0003180558528333855,0.19709040489415816
+18,Female,Undergraduate,Instagram,6.4,2.1,Smartphone,True,Always,Beneficial,Neutral,0.4618890801881601,0.003559252717136229,0.5345516670947036
+22,Male,Postgraduate,Instagram,7.5,1.9,Smartphone,True,Frequently,Neutral,Neutral,0.23790910073833416,0.01277947324355407,0.7493114260181117
+17,Male,High School,Instagram,2.9,2.1,Tablet,False,Sometimes,Beneficial,Beneficial,0.9841429946808011,1.2746487618750778e-06,0.015855730670436906

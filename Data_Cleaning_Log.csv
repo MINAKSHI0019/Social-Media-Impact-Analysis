@@ -1,0 +1,11 @@
+Column,Action,Affected records,Reason
+Student_ID,Trim whitespace; replace empty strings,0,Standardize text
+Gender,Trim whitespace; replace empty strings,0,Standardize text
+Academic_Level,Trim whitespace; replace empty strings,0,Standardize text
+Primary_Platform,Trim whitespace; replace empty strings,0,Standardize text
+Device_Type,Trim whitespace; replace empty strings,0,Standardize text
+Social_Comparison_Frequency,Trim whitespace; replace empty strings,0,Standardize text
+Overall_Impact,Trim whitespace; replace empty strings,0,Standardize text
+All columns,Remove duplicate rows,0,Avoid repeated records
+Perceived_Stress_Score,Fill with 13.0 (EDA only),46,Preserve records; training uses fold-specific imputation
+Academic_Performance_GPA,Fill with 3.46 (EDA only),85,Preserve records; training uses fold-specific imputation
